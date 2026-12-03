@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/dhschall/gem5-fdp,5,5
+/dhschall/gem5-fdp/blob/fdp/optional-requirements.txt,3,3
+/dhschall/gem5-fdp/blob/fdp/requirements.txt,2,2
+/dhschall/gem5-fdp/commits/fdp/optional-requirements.txt,2,2
+/dhschall/gem5-fdp/blob/0978d1fa/src/mem/coherent_xbar.hh,1,1
+/dhschall/gem5-fdp/blob/fdp/KCONFIG.md,1,1
+/dhschall/gem5-fdp/blob/fdp/README.md,1,1
+/dhschall/gem5-fdp/commits/fdp/README.md,1,1
+/dhschall/gem5-fdp/commits/fdp/requirements.txt,1,1
+/dhschall/gem5-fdp/issues,1,1
